@@ -218,7 +218,7 @@ Select a filename to view the corresponding step in the deployment.
 | [12-linux-ssh-connection.png](Images/linux-ssh-connection.png) | SSH session and Linux private IP |
 | [13-linux-dns-testing.png](Images/linux-dns-testing.png) | DNS and connectivity tests from Linux |
 | [14-windows-rdp-connection.png](Images/windows-rdp-connection.png) | RDP session and Windows private IP |
-| [15-windows-dns-testing.png](Images/windows-dns-testing.png) | DNS and connectivity tests from Windows |
+| [15-windows-dns-testing.png](Images/windows-dns-testing(1).png) | DNS and connectivity tests from Windows |
 
 Optional captures include `16-ssh-tunneling.png`, `17-windows-no-internet.png` and `18-private-connectivity.png`.
 
