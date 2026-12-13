@@ -204,21 +204,21 @@ Select a filename to view the corresponding step in the deployment.
 
 | Screenshot | Evidence |
 | --- | --- |
-| [01-vpc-configuration.png](screenshots/01-vpc-configuration.png) | VPC CIDR and DNS settings |
-| [02-subnet-configuration.png](screenshots/02-subnet-configuration.png) | Subnet CIDR and Availability Zone |
-| [03-internet-gateway.png](screenshots/03-internet-gateway.png) | Gateway attachment |
-| [04-route-table.png](screenshots/04-route-table.png) | Local route, internet route and subnet association |
-| [05-linux-security-group.png](screenshots/05-linux-security-group.png) | Linux inbound rules |
-| [06-windows-security-group.png](screenshots/06-windows-security-group.png) | RDP source group and ICMP rule |
-| [07-custom-network-interfaces.png](screenshots/07-custom-network-interfaces.png) | Both ENIs and private IP addresses |
-| [08-ec2-instances.png](screenshots/08-ec2-instances.png) | Linux and Windows instance states |
-| [09-elastic-ip.png](screenshots/09-elastic-ip.png) | Elastic IP association with Linux-ENI |
-| [10-private-hosted-zone.png](screenshots/10-private-hosted-zone.png) | Private zone and VPC association |
-| [11-private-dns-records.png](screenshots/11-private-dns-records.png) | Both A records |
-| [12-linux-ssh-connection.png](screenshots/12-linux-ssh-connection.png) | SSH session and Linux private IP |
-| [13-linux-dns-testing.png](screenshots/13-linux-dns-testing.png) | DNS and connectivity tests from Linux |
-| [14-windows-rdp-connection.png](screenshots/14-windows-rdp-connection.png) | RDP session and Windows private IP |
-| [15-windows-dns-testing.png](screenshots/15-windows-dns-testing.png) | DNS and connectivity tests from Windows |
+| [01-vpc-configuration.png](Images/vpc-configuration.png) | VPC CIDR and DNS settings |
+| [02-subnet-configuration.png](Images/subnet-configuration.png) | Subnet CIDR and Availability Zone |
+| [03-internet-gateway.png](Images/internet-gateway.png) | Gateway attachment |
+| [04-route-table.png](Images/route-table.png) | Local route, internet route and subnet association |
+| [05-linux-security-group.png](Images/linux-security-group.png) | Linux inbound rules |
+| [06-windows-security-group.png](Images/windows-security-group.png) | RDP source group and ICMP rule |
+| [07-custom-network-interfaces.png](Images/custom-network-interfaces.png) | Both ENIs and private IP addresses |
+| [08-ec2-instances.png](Images/ec2-instances.png) | Linux and Windows instance states |
+| [09-elastic-ip.png](Images/elastic-ip.png) | Elastic IP association with Linux-ENI |
+| [10-private-hosted-zone.png](Images/private-hosted-zone.png) | Private zone and VPC association |
+| [11-private-dns-records.png](Images/private-dns-records.png) | Both A records |
+| [12-linux-ssh-connection.png](Images/linux-ssh-connection.png) | SSH session and Linux private IP |
+| [13-linux-dns-testing.png](Images/linux-dns-testing.png) | DNS and connectivity tests from Linux |
+| [14-windows-rdp-connection.png](Images/windows-rdp-connection.png) | RDP session and Windows private IP |
+| [15-windows-dns-testing.png](Images/windows-dns-testing.png) | DNS and connectivity tests from Windows |
 
 Optional captures include `16-ssh-tunneling.png`, `17-windows-no-internet.png` and `18-private-connectivity.png`.
 
