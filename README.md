@@ -245,5 +245,4 @@ After saving the evidence, remove only resources dedicated to this lab. Release 
 
 ---
 
-**Author** — Arun Kumar  
 **Deployment Region** — Asia Pacific (Mumbai) · `ap-south-1`
